@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+artifacts/
+data/private/
+*.keras
+*.h5
+*.pkl

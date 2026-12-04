@@ -1,0 +1,7 @@
+{
+  "datasets": [
+    {"name": "notes", "path": "data/notes.txt"},
+    {"name": "projects", "path": "data/projects.csv", "text_field": "text"},
+    {"name": "observations", "path": "data/observations.jsonl", "text_field": "text"}
+  ]
+}
