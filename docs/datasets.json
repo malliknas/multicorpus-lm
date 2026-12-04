@@ -1,0 +1,85 @@
+{
+  "datasets": [
+    {
+      "file_sha256": "8c365b0b6b93fb230d9435015324f0a955aeebbe83802c00bb930a2cf419960d",
+      "records_read": 1,
+      "empty_records": 0,
+      "name": "notes",
+      "path": "data\\notes.txt",
+      "text_field": "text",
+      "duplicate_records": 0,
+      "short_records": 0,
+      "split_method": "token_tail",
+      "split_token": 279,
+      "training_documents": [
+        "645a334c9e7be58fd508a470c5fa3e056824eee854e3c91e657478ad7cb7ab38"
+      ],
+      "validation_documents": [
+        "645a334c9e7be58fd508a470c5fa3e056824eee854e3c91e657478ad7cb7ab38"
+      ],
+      "training_tokens": 279,
+      "validation_tokens": 70,
+      "training_windows": 31,
+      "validation_windows": 5,
+      "validation_unknown_fraction": 0.37142857142857144
+    },
+    {
+      "file_sha256": "5d2c2f54a3a08bec057cb3e963a8d4c30b27ae45884c537b2e9d3be3c87a3af8",
+      "records_read": 6,
+      "empty_records": 0,
+      "name": "projects",
+      "path": "data\\projects.csv",
+      "text_field": "text",
+      "duplicate_records": 0,
+      "short_records": 0,
+      "split_method": "documents",
+      "training_documents": [
+        "8e02923ddccf815b02d71e806503f835489ffca684d51d8990b2ea5721fc4897",
+        "11f8a34729b64b1be8d56b21a71dcede5fe027c4be40e4d7d8cbba740cf3cd09",
+        "6e20d586d8048e78b64c8ba86935b76158b8c1be64429b21b4a545e2b132c852",
+        "41ce084d87ac3627130b9accdc14bc268674b02b6aee60c8eaeedb5ed87e0e26",
+        "ecf40c0147e2ead1c5a0827d2b04552b4c4e6413864cf49a10ea0092b44c9e53"
+      ],
+      "validation_documents": [
+        "dc6722009b057c4ba5be3d7df485ee07d83aca5bcf164e979c3a5229bda264a1"
+      ],
+      "training_tokens": 555,
+      "validation_tokens": 111,
+      "training_windows": 50,
+      "validation_windows": 10,
+      "validation_unknown_fraction": 0.0
+    },
+    {
+      "file_sha256": "a59ad50620f4681346e92a01770cb772b49ac356405a5ff25398637f8516e946",
+      "records_read": 6,
+      "empty_records": 0,
+      "name": "observations",
+      "path": "data\\observations.jsonl",
+      "text_field": "text",
+      "duplicate_records": 0,
+      "short_records": 0,
+      "split_method": "documents",
+      "training_documents": [
+        "838013221f507d848c1fd4502f74b426a7cb53d0c6e0598d57f65c2482811d28",
+        "ca4df2714d4920c586570ba049681fc1ec6be3f8bee55bb0e2afecdb3ea36e81",
+        "dcf6860c93b8ef6dc6ade464447e20ab8c9c275dae4dbc6f05d7c3781594a935",
+        "da4024615a5b519878f3442368d5672d24f6cef5cb1acd16a9ecb55fa5364dec",
+        "1515f6a4030dfab188e301b883af541f4a79a31b5138d34b972303df733eaad1"
+      ],
+      "validation_documents": [
+        "9d94554a71b56833388ea67ebede925045f12e3b27806d767e3a6f9298580ab9"
+      ],
+      "training_tokens": 550,
+      "validation_tokens": 110,
+      "training_windows": 50,
+      "validation_windows": 10,
+      "validation_unknown_fraction": 0.0
+    }
+  ],
+  "vocabulary_size": 276,
+  "training_windows": 131,
+  "validation_windows": 25,
+  "context": 32,
+  "stride": 8,
+  "seed": 42
+}

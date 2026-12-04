@@ -1,0 +1,27 @@
+{
+  "combined_validation": {
+    "loss": 4.899431228637695,
+    "accuracy": 0.10000000149011612,
+    "perplexity": 134.21342122131267
+  },
+  "per_dataset": {
+    "notes": {
+      "loss": 6.717158317565918,
+      "accuracy": 0.06875000149011612,
+      "perplexity": 826.4656185670831
+    },
+    "projects": {
+      "loss": 4.301385879516602,
+      "accuracy": 0.13124999403953552,
+      "perplexity": 73.80200354296677
+    },
+    "observations": {
+      "loss": 4.588613510131836,
+      "accuracy": 0.08437500149011612,
+      "perplexity": 98.3579632593066
+    }
+  },
+  "parameters": 102548,
+  "epochs_run": 8,
+  "best_epoch": 8
+}

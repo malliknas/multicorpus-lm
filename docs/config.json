@@ -1,0 +1,28 @@
+{
+  "command": "train",
+  "data": [
+    "data/notes.txt",
+    "data/projects.csv",
+    "data/observations.jsonl"
+  ],
+  "manifest": null,
+  "text_field": "text",
+  "context": 32,
+  "stride": 8,
+  "validation_fraction": 0.2,
+  "vocab_size": 4000,
+  "seed": 42,
+  "output": "artifacts/example",
+  "epochs": 8,
+  "batch_size": 16,
+  "embedding_dim": 64,
+  "heads": 4,
+  "ff_dim": 128,
+  "blocks": 2,
+  "dropout": 0.2,
+  "tensorflow_version": "2.19.0",
+  "artifact_sha256": {
+    "model.keras": "f61b7ded8fb49f722bab129a3ffd90d603ed313913582e2b0037c126efa67f63",
+    "vocabulary.json": "71fd12fa21489ff6944d095570b88e7740a119b5d716ddcc990573805527305c"
+  }
+}
