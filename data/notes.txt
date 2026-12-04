@@ -1,0 +1,20 @@
+The experiment studies how a small language model predicts the next word in a sequence.
+The training collection contains fictional research notes and project descriptions written for a software demonstration.
+Each dataset is read separately so that its format and selected text field can be checked before training.
+Text is divided into words and punctuation, and a vocabulary gives each training token an integer identifier.
+The validation partition is kept separate while model parameters are updated using only the training partition.
+When a dataset contains several documents, entire documents are assigned to the two partitions.
+When a dataset contains only one document, a contiguous final segment is reserved for validation instead.
+Training examples are windows of earlier tokens paired with the following tokens from the same document.
+A causal attention mask restricts each prediction to the available prefix rather than later text.
+Token embeddings represent vocabulary items as numerical vectors, and positional encodings represent their order.
+The model computes a score for each possible next token and compares these scores with the observed training targets.
+An optimization step adjusts the parameters to reduce the average prediction error across a batch of examples.
+Validation loss is measured after each epoch to identify when fitting the training collection stops helping the held out text.
+The saved experiment includes model weights, vocabulary, dataset statistics, hyperparameters, and training history.
+Generation begins with a prompt and selects an additional token from the predicted distribution.
+The selected token becomes part of the input for the following prediction until the requested text length is reached.
+Small training collections can produce repetition and unsupported statements even when the training loss decreases.
+Experiments should therefore report failure cases and compare results with a suitable baseline on independent text.
+These notes are synthetic examples rather than observations from an external study or benchmark.
+All numerical results in the project report are measured by running the supplied implementation on the included data.
